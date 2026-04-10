@@ -1,0 +1,187 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+
+    min-height: 100vh; 
+    width: 100%;
+    margin: 0;
+}
+
+#machine {
+    display: inline-block;
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+}
+
+#machine-img {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    display: block;
+}
+
+#machine-display {
+  position: absolute; 
+
+  top: 15%;
+  right: 18.8%; 
+  
+  background-color: black;
+  width: 13.5%;
+  height: 13%;
+  
+  color: white;
+  border-width: 2px;
+  border-color: grey;
+  border-style: solid;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  container-type: inline-size;
+}
+
+#machine-drinks {
+    position: absolute;
+
+    top: 14.1%;
+    left: 20.5%;
+
+    width: 44.4%;
+    height: 6.52%;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 100%;   
+
+    justify-items: center;
+    align-items: end;
+}
+
+#machine-display > p {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 16cqw;
+}
+
+#machine-drinks > .shelf-drink {
+    width: 80%;
+    height: auto;
+    max-height: 100%;
+}
+
+#machine-coins {
+    position: absolute;
+
+    bottom: 40%;
+    right: 0%;
+    
+    width: 50%;   
+    height: 30%;
+
+    border-style: solid;
+    border-width: 1px;
+
+    color: rgba(0,0,0,0)
+}
+
+#machine-bin {
+    position: absolute;
+
+    bottom: 21.2%;
+    left: 28%;
+
+    width: 29.6%;
+    height: 7.4%;
+    
+    background-color: black;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#machine-bin > .drink {
+    width: auto;
+    height: 90%;
+    max-height: 100%;
+}
+
+#wallet {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+    justify-content: space-around;
+
+}
+
+.coin {
+    width: 30%;
+    height: auto;
+}
+
+#trash-area {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    width: 100vw;
+    height: 15vh;
+}
+
+#trash {
+    width: 25%;
+    max-height: 100%;
+    height: auto;
+}
+
+#change {
+    position: absolute;
+
+    bottom: 32.5%;
+    right: 23.5%;
+
+    width: 4.38%;
+    height: 3.34%;
+    
+    background-color: black;
+ 
+    display: none;
+
+    justify-items: center;
+    align-items: center;
+}
+
+#change > .coin {
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 840px) {
+    body {
+        flex-direction: row-reverse;
+    }
+    #machine-img {
+        max-height: 90vh;
+    }
+    #wallet {
+        flex-direction: column;
+        width: 100px;
+    }
+    .coin {
+        width: 100%;
+    }
+    #trash-area {
+        height: 100vh;
+        width: 30vw;
+    }
+    #trash {
+        width: 40%;
+        margin-bottom: 12vh;
+    }
+}
