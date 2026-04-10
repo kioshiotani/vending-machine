@@ -2,7 +2,6 @@
 
 Este projeto é uma atividade avaliativa desenvolvida para a disciplina **Introdução ao Desenvolvimento Web (SCC0219)**. A aplicação simula o funcionamento de uma vending machine interativa.
 
----
 
 ## Como Executar o Projeto
 
@@ -12,7 +11,6 @@ Para rodar o projeto localmente, certifique-se de ter o [Node.js](https://nodejs
 npx http-server . -o -p 9999
 ```
 
----
 
 ## Instruções de uso da máquina
 
