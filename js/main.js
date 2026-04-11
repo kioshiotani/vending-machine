@@ -96,7 +96,7 @@ async function main() {
                 } else {
                     const change_area = document.getElementById('change')
                     change_area.style.display = 'none'
-                    machine.display.msg()
+                    machine.display_msg()
                 }
             }
         })
